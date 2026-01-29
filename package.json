@@ -1,0 +1,21 @@
+{
+  "name": "sun789-api-proxy",
+  "version": "1.0.0",
+  "description": "Proxy API for sun789 with field name transformation",
+  "main": "sun789.js",
+  "scripts": {
+    "start": "node sun789.js",
+    "dev": "nodemon sun789.js"
+  },
+  "keywords": ["sun789", "api", "proxy", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
